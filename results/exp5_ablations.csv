@@ -1,0 +1,19 @@
+scenario,variant,mean_goodput,rel_to_basin,mean_p99_wait_s,mean_comp_frac,trapped_count
+1P3D_host_x5,BASIN,893.87,1.0,474.51,0.9983,0
+1P3D_host_x5,w/o lending,794.8,0.889,1733.27,0.986,0
+1P3D_host_x5,w/o priority order,182.67,0.204,5474.18,0.3617,5
+1P3D_host_x5,w/o admission,884.4,0.989,0.0,0.9969,0
+1P3D_host_x5,lending only,139.6,0.156,0.0,0.2723,5
+1P3D_host_x5,BASIN-Arrival,717.87,0.803,2.84,0.9989,0
+1P3D_gpu_x5,BASIN,716.67,1.0,28.22,1.0,0
+1P3D_gpu_x5,w/o lending,568.8,0.794,2260.7,0.988,0
+1P3D_gpu_x5,w/o priority order,274.13,0.383,3049.72,0.7469,3
+1P3D_gpu_x5,w/o admission,695.2,0.97,0.0,1.0,0
+1P3D_gpu_x5,lending only,196.53,0.274,0.0,0.5144,5
+1P3D_gpu_x5,BASIN-Arrival,696.4,0.972,1.71,1.0,0
+1P3D_late45,BASIN,281.9,1.0,1832.01,0.9999,0
+1P3D_late45,w/o lending,235.9,0.837,2908.03,0.9989,0
+1P3D_late45,w/o priority order,85.3,0.303,7963.23,0.3155,5
+1P3D_late45,w/o admission,280.9,0.996,0.0,0.9998,0
+1P3D_late45,lending only,84.7,0.3,0.0,0.2757,5
+1P3D_late45,BASIN-Arrival,262.4,0.931,134.5,1.0,0

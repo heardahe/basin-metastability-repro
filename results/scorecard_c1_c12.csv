@@ -1,0 +1,13 @@
+id,claim,achieved,passed
+C1,Transient surge metastability (H100 1P1D),"no-surge h=0.91 gp=200; +33% trap=20%; +100% trap=60%, h=0.25, gp drop=84%",True
+C2,Causal short-session burst removal,"natural trapped=100%, N_base@90m ratio=4.57x; terminated trapped=0%, recov=1.2m",True
+C3,Hit-rate cliff & decode KV lockup,"knee W/C=1.88, uncached surge=9.1x, idle reserved decode KV=87%",True
+C4,1P3D cache-tier recoverable load monotonicity,GPU=6.0 -> 2x=11.0 -> 10x=16.0 -> 40x=16.0 sess/min,True
+C5,Fluid ODE bistability & 36-deployment classifier,"bistable=True, recall=100.0% (FN=0), acc=72.2% (26/36)",True
+C6,Post-surge arrival reversal & cache hysteresis,"recov@0.1=100%, trap@0.5=100%, hysteresis Δh[1.5,1.8]=0.56",True
+C7,6-scenario #1 dominance + healthy & outputs-3x controls,"1P3D 1.28-1.48x best, 1P1D 1.24-1.42x best, 4.71-23.30x HiCache; healthy=100.0%, out3x=99.9%",True
+C8,x3-x6 surge sweep & Bailian NHPP dominance,"BASIN trapped=0, min_comp=97.6%, max_shed=0.38%, #1 all surges=True, #1 Bailian=True",True
+C9,2P6D router ordering & x5 surge dominance,"λc=39.9>28.3>22.4, κ=0.88>0.76>0.56, BASIN 1.42-1.54x best",True
+C10,Late activation recovery (t=45 min),BASIN=281.9 (comp=100.0%) vs Continuum=198.9 (1.42x) vs HiCache=85.7 (3.29x),True
+C11,Post-surge multi-system ordering & wait advantage,BASIN=859 > prio-only=784 >= Continuum=605 > HiCache=125; p90W BASIN=0s vs TA=371s,True
+C12,"Ablations, r trade-off & Ridge LOTO predictor","GPU w/o lend=0.79x, late w/o prio=0.30x, lend-only=0.16x; prior=718<Ridge=894<true=1041; ρ_s=0.621",True
